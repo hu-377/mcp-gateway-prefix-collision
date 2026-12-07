@@ -1,0 +1,9 @@
+node_modules/
+.ssh/
+*.log
+*.jsonl
+out_*.txt
+view_*.txt
+run_*.txt
+.env
+.DS_Store

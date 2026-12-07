@@ -1,0 +1,19 @@
+{
+  "name": "mcp-gateway-prefix-collision",
+  "version": "1.0.0",
+  "description": "PoC: qualified-name collisions in MCP gateways that prefix tool names with the server name",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "legit-first": "node gateway_client.js alpha_beta_go",
+    "attacker-first": "node gateway_client.js alpha_beta_go",
+    "patched": "node gateway_client.js alpha_beta_go",
+    "matrix": "node collision_matrix.js",
+    "detect": "node collision_detector.js",
+    "multimcp": "node verify_multimcp_a_class.js",
+    "model": "python verify_model_python.py"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.15.0"
+  }
+}
